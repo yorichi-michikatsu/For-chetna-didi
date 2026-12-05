@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d22">
+<title>For Chetna Didi ✨</title>
+<style>
+:root{--night:#080c20;--blue:#17234c;--gold:#ffd98a;--pink:#ff9fc7;--cream:#fff4dc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 35%,#27396d 0%,#111a3c 38%,#080c20 78%);overflow-x:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;min-height:100vh}
+.screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:36px 18px;text-align:center}
+.panel{width:min(900px,100%);margin:auto}
+.eyebrow{font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#f8dca4}
+h1{font-size:clamp(46px,10vw,100px);line-height:.96;font-weight:400;letter-spacing:-.055em;margin:18px 0;color:#fff1d0;text-shadow:0 0 35px #ffda9a55}
+h2{font-size:clamp(32px,6vw,58px);font-weight:400;margin:0 0 12px}
+p{font:16px/1.7 system-ui,sans-serif;color:#d8def5;max-width:570px;margin:12px auto}
+button{border:1px solid #f7d99b88;background:linear-gradient(135deg,#f7d99b,#c78b50);color:#21172a;border-radius:999px;padding:14px 25px;font:700 12px system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 32px #d6a55b35;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+button.secondary{background:#ffffff0b;color:#ffedc8;border-color:#ffffff38;box-shadow:none}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.portal{width:190px;height:190px;margin:35px auto 28px;border-radius:50%;border:2px solid #f6d99c99;box-shadow:0 0 24px #f8dca455,inset 0 0 35px #f8dca433,0 0 100px #8c8aff44;position:relative;animation:float 5s ease-in-out infinite}
+.portal:before,.portal:after{content:"";position:absolute;inset:12px;border:1px solid #ffffff66;border-radius:50%;transform:rotateX(65deg) scaleY(.65)}
+.portal:after{inset:28px;transform:rotateY(65deg) scaleX(.65)}
+.portal span{position:absolute;inset:0;display:grid;place-items:center;font-size:58px;filter:drop-shadow(0 0 15px #ffe4a5)}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+.hidden{display:none!important}
+.cake-stage{height:430px;display:grid;place-items:center;perspective:900px;position:relative;margin:10px auto}
+.cake{position:relative;width:min(330px,80vw);height:300px;transform-style:preserve-3d;animation:cakeFloat 5s ease-in-out infinite}
+@keyframes cakeFloat{50%{transform:translateY(-9px) rotateY(-5deg)}}
+.plate{position:absolute;bottom:18px;left:50%;transform:translateX(-50%) rotateX(68deg);width:340px;max-width:95vw;height:115px;border-radius:50%;background:linear-gradient(180deg,#fff4d8,#b8c5e4 60%,#6d78a7);box-shadow:0 15px 28px #0008,0 0 28px #fff7}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:18px 18px 30px 30px;box-shadow:inset -14px -10px 18px #54264b55,inset 12px 8px 18px #fff5,0 18px 22px #0006}
+.tier.bottom{bottom:55px;width:285px;height:105px;background:linear-gradient(90deg,#8f477b,#e9a5bc 35%,#bd668c 72%,#783d70)}
+.tier.top{bottom:145px;width:220px;height:90px;background:linear-gradient(90deg,#e9c0c8,#fff0d4 38%,#e5a6bd 78%,#a75a87);border-radius:18px 18px 24px 24px}
+.tier.top:before,.tier.bottom:before{content:"";position:absolute;top:0;left:0;right:0;height:22px;border-radius:50%;background:linear-gradient(90deg,#fff0d9,#fff9e8 55%,#f3c4d2);box-shadow:0 4px 8px #713b5b44}
+.drip{position:absolute;top:14px;left:20%;width:17px;height:30px;border-radius:0 0 12px 12px;background:#fff0d9}
+.drip.d2{left:52%;height:23px}.drip.d3{left:78%;height:34px}
+.berries{position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-size:25px;letter-spacing:9px;white-space:nowrap;filter:drop-shadow(0 2px 3px #7d3b4e)}
+.candle-row{position:absolute;bottom:223px;left:50%;transform:translateX(-50%);display:flex;gap:17px;z-index:4}
+.candle{width:12px;height:55px;border-radius:4px 4px 2px 2px;background:repeating-linear-gradient(135deg,#fff0d8 0 7px,#d98aab 7px 13px);position:relative;cursor:pointer;box-shadow:0 0 8px #fff5}
+.flame{position:absolute;width:15px;height:23px;left:-1.5px;top:-24px;border-radius:50% 50% 48% 48%;background:radial-gradient(ellipse at 50% 70%,#fffbd1 0 18%,#ffd36b 35%,#ff8c45 70%,transparent 72%);filter:drop-shadow(0 0 8px #ffc76b);animation:flicker .14s infinite alternate;transform-origin:50% 100%}
+.flame.off{display:none}
+@keyframes flicker{to{transform:rotate(5deg) scale(.88)}}
+.cake-hint{font:12px system-ui,sans-serif;color:#f6dba9;letter-spacing:.08em;margin-top:-12px}
+.memory-card{max-width:650px;margin:25px auto;padding:30px;border:1px solid #ffe5b755;border-radius:24px;background:linear-gradient(145deg,#ffffff13,#ffffff05);box-shadow:0 20px 70px #0003;backdrop-filter:blur(12px)}
+.gift{font-size:76px;filter:drop-shadow(0 0 25px #ffd98a88);animation:float 4s ease-in-out infinite}
+#message{font-size:clamp(20px,4vw,30px);line-height:1.5;color:#fff0d2}
+footer{padding:25px;text-align:center;color:#aeb9df;font:11px system-ui,sans-serif;letter-spacing:.1em}
+.music-status{font:11px system-ui,sans-serif;color:#d8def5;min-height:18px;margin-top:10px}
+@media(max-width:480px){.cake-stage{height:365px}.cake{transform:scale(.86)}@keyframes cakeFloat{50%{transform:translateY(-8px) scale(.86) rotateY(-5deg)}}.plate{width:310px}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<main>
+<section class="screen" id="welcome">
+ <div class="panel">
+  <div class="eyebrow">A little universe, made just for you</div>
+  <div class="portal"><span>✦</span></div>
+  <h1>Something magical<br>is waiting, Chetna Didi.</h1>
+  <p>Beyond this little portal is a celebration filled with wishes, wonder and a whole lot of love.</p>
+  <div class="actions"><button id="enter">Enter the celebration ✨</button></div>
+  <div class="music-status" id="musicStatus">Sound begins when you enter</div>
+ </div>
+</section>
+<section class="screen hidden" id="party">
+ <div class="panel">
+  <div class="eyebrow">Tonight, the stars celebrate you</div>
+  <h2>Happy Birthday,<br><span style="color:#ffdb9d">Chetna Didi!</span></h2>
+  <p>Make a wish. The whole universe is listening.</p>
+  <div class="cake-stage">
+   <div class="cake">
+    <div class="candle-row" aria-label="Tap each candle to toggle its flame">
+     <div class="candle" role="button" tabindex="0" aria-label="Candle 1"><i class="flame"></i></div>
+     <div class="candle" role="button" tabindex="0" aria-label="Candle 2"><i class="flame"></i></div>
+     <div class="candle" role="button" tabindex="0" aria-label="Candle 3"><i class="flame"></i></div>
+     <div class="candle" role="button" tabindex="0" aria-label="Candle 4"><i class="flame"></i></div>
+     <div class="candle" role="button" tabindex="0" aria-label="Candle 5"><i class="flame"></i></div>
+    </div>
+    <div class="tier top"><span class="drip"></span><span class="drip d2"></span><span class="drip d3"></span><span class="berries">✦ ✧ ✦</span></div>
+    <div class="tier bottom"></div>
+    <div class="plate"></div>
+   </div>
+  </div>
+  <div class="cake-hint">TAP THE CANDLES TO LIGHT OR EXTINGUISH THEM</div>
+  <div class="actions">
+   <button id="wish">Make a wish ✨</button>
+   <button class="secondary" id="music">♫ Music: On</button>
+  </div>
+  <div class="music-status" id="partyStatus">A little birthday melody is playing</div>
+ </div>
+</section>
+<section class="screen hidden" id="finale">
+ <div class="panel">
+  <div class="eyebrow">A wish sent into the stars</div>
+  <div class="gift">🎁</div>
+  <h2>May your year be<br><span style="color:#ffdb9d">wonderful.</span></h2>
+  <div class="memory-card">
+   <div id="message">Chetna Didi, may your days be filled with laughter, your heart with peace, and your life with beautiful surprises. Happy Birthday! ❤️</div>
+  </div>
+  <p>With lots of love, from your family.</p>
+  <div class="actions"><button id="fireAgain">More fireworks ✨</button><button class="secondary" id="back">Visit the cake again</button></div>
+ </div>
+</section>
+<footer>MADE WITH LOVE • A LITTLE BIRTHDAY WONDERLAND</footer>
+</main>
+<script>
+const canvas=document.getElementById('sky'),ctx=canvas.getContext('2d');
+let W,H,stars=[],bursts=[],raf;
+function resize(){W=canvas.width=innerWidth*devicePixelRatio;H=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';stars=Array.from({length:Math.min(150,Math.floor(innerWidth/5))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,a:Math.random(),s:Math.random()*.012+.003}));}
+addEventListener('resize',resize);resize();
+function firework(x=Math.random()*W,y=Math.random()*H*.55){let hue=[38,190,320,265,48][Math.floor(Math.random()*5)];for(let i=0;i<75;i++){let a=Math.PI*2*i/75,sp=(Math.random()*3+1.3)*devicePixelRatio;bursts.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:1,hue,size:Math.random()*2.5+1});}}
+function draw(){ctx.clearRect(0,0,W,H);for(let s of stars){s.a+=s.s;if(s.a>1||s.a<0)s.s*=-1;ctx.globalAlpha=.25+Math.abs(s.a)*.65;ctx.fillStyle='#fff3d4';ctx.beginPath();ctx.arc(s.x,s.y,s.r*devicePixelRatio,0,Math.PI*2);ctx.fill();}ctx.globalAlpha=1;bursts=bursts.filter(p=>p.life>0);for(let p of bursts){ctx.globalAlpha=p.life;ctx.fillStyle=`hsl(${p.hue} 95% 72%)`;ctx.beginPath();ctx.arc(p.x,p.y,p.size*devicePixelRatio,0,Math.PI*2);ctx.fill();p.x+=p.vx;p.y+=p.vy;p.vy+=.035*devicePixelRatio;p.vx*=.99;p.life-=.012;}ctx.globalAlpha=1;raf=requestAnimationFrame(draw);}
+draw();
+let audio=null,master=null,playing=false,melodyTimer=null,step=0;
+function startMusic(){if(!audio){audio=new (window.AudioContext||window.webkitAudioContext)();master=audio.createGain();master.gain.value=.12;master.connect(audio.destination);}audio.resume();playing=true;const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5];function tick(){if(!playing)return;let now=audio.currentTime;let osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.value=notes[step%notes.length];gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.24,now+.04);gain.gain.exponentialRampToValueAtTime(.0001,now+.48);osc.connect(gain);gain.connect(master);osc.start(now);osc.stop(now+.5);step++;melodyTimer=setTimeout(tick,430);}tick();}
+function stopMusic(){playing=false;clearTimeout(melodyTimer);}
+const $=id=>document.getElementById(id);
+$('enter').onclick=()=>{$('welcome').classList.add('hidden');$('party').classList.remove('hidden');startMusic();$('musicStatus').textContent='A little birthday melody is playing';for(let i=0;i<3;i++)setTimeout(()=>firework(),i*350);};
+document.querySelectorAll('.candle').forEach(c=>{function toggle(){c.querySelector('.flame').classList.toggle('off');}c.onclick=toggle;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}};});
+$('music').onclick=()=>{if(playing){stopMusic();$('music').textContent='♫ Music: Off';$('partyStatus').textContent='Music paused';}else{startMusic();$('music').textContent='♫ Music: On';$('partyStatus').textContent='A little birthday melody is playing';}};
+$('wish').onclick=()=>{for(let i=0;i<5;i++)setTimeout(()=>firework(W*(.15+Math.random()*.7),H*(.15+Math.random()*.35)),i*260);$('party').classList.add('hidden');$('finale').classList.remove('hidden');};
+$('fireAgain').onclick=()=>{for(let i=0;i<7;i++)setTimeout(()=>firework(),i*220);};
+$('back').onclick=()=>{$('finale').classList.add('hidden');$('party').classList.remove('hidden');};
+</script>
+</body>
+</html>
